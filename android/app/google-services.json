@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102027653739",
+    "project_id": "ica14-fcm",
+    "storage_bucket": "ica14-fcm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102027653739:android:16fa63b9c8ce37996d372e",
+        "android_client_info": {
+          "package_name": "com.example.ica14_fcm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2bN4ucFhooxSxmp138mAj5c0QcorJC6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
